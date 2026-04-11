@@ -1,0 +1,5 @@
+# Local secret config (do not commit)
+static/local/groq-secrets.local.html
+
+# Optional local environment files
+.env
